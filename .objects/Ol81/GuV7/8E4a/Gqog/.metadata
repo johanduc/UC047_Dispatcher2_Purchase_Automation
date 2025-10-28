@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SAP Logon 770",
+  "Type": "Element",
+  "Id": "GqogC9ZxQEOdcNQ1W6G-0Q",
+  "Reference": "6ghTFvSSZ0uS2Plwp-Q2cQ/GqogC9ZxQEOdcNQ1W6G-0Q",
+  "ParentRef": "6ghTFvSSZ0uS2Plwp-Q2cQ/8E4ahRPBskqaBJMJnEUStA",
+  "Created": "2025-05-08T02:36:17.7093699Z",
+  "Updated": "2025-05-08T02:36:17.7093699Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
